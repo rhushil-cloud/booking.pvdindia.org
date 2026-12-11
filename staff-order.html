@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=5fa1f1a2-2adc-4773-897f-582319b9b890
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+    <base target="_top">
+    <title>PVD</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+<script>
+window.PVD_EMBEDDED_DATA = {
+  "Species": [
+    "Dog",
+    "Cat",
+    "Cow",
+    "Buffalo",
+    "Bul",
+    "Horse",
+    "Rabbit",
+    "Goat",
+    "Sheep",
+    "Human (Only for Brucellosis)",
+    "Bird",
+    "Other"
+  ],
+  "Gender/Age": [
+    "Male",
+    "Female",
+    "Other"
+  ],
+  "REF.BY.DOCTOR": [
+    "Dr.Rekha Patel (Solapur)",
+    "Dr.Netaji Shingate",
+    "Dr.Kadam (Solapur)",
+    "Dr.N.Mahajan (Baramati)",
+    "Dr.Ranjeet Navale (Solapur)",
+    "Dr.Prashant Parandkar",
+    "Dr.Metkari (Markal)",
+    "Dr.Khore (Manjari)",
+    "Dr.Chamare",
+    "Dr.Santosh Garande (Markal)",
+    "Dr.Tasgaonkar (Satara)",
+    "Dr.Survase Baramati",
+    "Dr.Gaurav Mestry",
+    "Dr.Theurkar (Khed)",
+    "Shiv pharma (saswad)",
+    "Dr.Namrata Ambekar",
+    "Dr.Shaileja Khobragade",
+    "Dr.Rushikesh Pokale",
+    "Dr.Preeti Chikhalikar",
+    "Dr.Pramod Dhigore(Chakan)",
+    "Dr.Suraj Naiknaware",
+    "Dr.Anil Lahane",
+    "Dr.Anil Chaudhary",
+    "Dr.PVD",
+    "Other"
+  ],
+  "LOCATION": [
+    "Chakan",
+    "Latur",
+    "Happy Paws Pet clinic, Solapur",
+    "Solapur",
+    "Dr.Kadams Pet Clinic, Solapur",
+    "Mulshi",
+    "Khed",
+    "PetHome Baramati",
+    "Pirangut",
+    "Nashik",
+    "Farm Five Agro,Manjari",
+    "Manjari",
+    "Markal",
+    "Satara",
+    "Animal rahat Solapur",
+    "Pet Care Clinic, Solapur",
+    "Saswad",
+    "Goa",
+    "Other"
+  ],
+  "NAME OF TEST": [
+    "Haemogram/CBC",
+    "Fecal Examination",
+    "Skin Scrapping",
+    "Urine - Routine",
+    "Urine Protein: Creatinine Ratio",
+    "Cross Matching per donar: including CBC of donor (CBC of recipient will be charged extra)",
+    "Culture and Sensitivity (Aerobic Bacterial)",
+    "Culture and Sensitivity (Fungal)",
+    "T4-Total",
+    "T4-Free",
+    "T3- Total",
+    "TSH",
+    "T. Panel-1 (T3, T4-Total, TSH)",
+    "T. Panel-2 (T4-Total, Free)",
+    "Testosterone",
+    "Estrogen",
+    "Progesterone",
+    "Cytology:",
+    "Histopathology",
+    "Vitamin B12",
+    "Vitamin D3",
+    "Liver Function Test (LFT):",
+    "Kidney Function Test (KFT):",
+    "LFT & KFT",
+    "Pancreatic Function (PFT):",
+    "Lipid Profile:",
+    "Cardiac Enzymes:",
+    "Full Profile:",
+    "Routine Biochemical Profile: ",
+    "Complete Profile:",
+    "Kidney-Lyte Profile:",
+    "Pre-operative Profile:",
+    "Geriatric Profile:",
+    "ALT/SGPT",
+    "ALP (Alk Phos)",
+    "BUN/ Urea",
+    "Creatinine",
+    "Bilirubin, Total",
+    "Bilirubin, Direct",
+    "Total Proteins",
+    "Albumin",
+    "Amylase",
+    "Lipase",
+    "Glucose",
+    "Chol-Total",
+    "Chol-LDL/Chol- HDL",
+    "Triglycerides",
+    "Creat Kinase",
+    "CK-MB",
+    "GGT",
+    "Bile Acids-Total",
+    "LDH",
+    "Uric Acid",
+    "Phenobarb (Gardinal)",
+    "CRP",
+    "Anti CCP",
+    "Cortisol-Random",
+    "Electrolytes: (Sodium/ Potassium/Chlorides)",
+    "Calcium",
+    "Phosphorus",
+    "Magnesium",
+    "Bicarbonate",
+    "Beucella RBPT",
+    "D-dimer",
+    "Iron",
+    "Zinc",
+    "FLOTE",
+    "Sex Determination Test",
+    "Semen Culture",
+    "Creatine Phosphokinase (CPK)",
+    "Hba1c",
+    "Fructosamine",
+    "FSH",
+    "LH",
+    "SDMA ",
+    "Canine Pancreatic Lipase (CPL)",
+    "RA Factor (Rheumatoid arthritis) ",
+    "Total iron",
+    "Ferratin ",
+    "A1 & A2",
+    "Canine Distemper Virus Antigen (CDV Ag)",
+    "Canine Parvo Virus Antigen (CPV Ag)",
+    "Canine Brucella Antibody (Brucella canis Ab)",
+    "Canine Parvo/Corona/Giardia Antigen (CPV/CCV/Giardia Ag)",
+    "Canine Distemper & Adeno & Influenza Virus Antigen (CDV/CAV/CIV Ag) Combo",
+    "SNAP 4DX plus",
+    "PCR Canine Tick Fever Panel (10 Parasite)",
+    "PCR Canine Tick Fever Panel",
+    "PCR Canine Babesia Panel",
+    "PCR Mycoplasma haemocanis",
+    "PCR Canine Leptospira spp.",
+    "PCR Canine Rabies virus",
+    "PCR Canine Distemper virus (CDV)",
+    "PCR Canine Parvovirus-2",
+    "PCR Canine Herpesvirus",
+    "PCR Canine Diarrheal Panel",
+    "PCR Canine Respiratory / Kennel Cough",
+    "PCR Feline Diarrheal Panel",
+    "Feline Immunodeficiency Virus Antibody /Feline Leukemia Virus Antigen (FIV Ab/FeLV Ag) Combo",
+    "Toxoplasma IgG/IgM Antibody (TOXO Ab)",
+    "PCR FELINE Tick Fever Panel",
+    "PCR Feline Infectious Peritonitis (FIP)",
+    "PCR Feline Parvovirus",
+    "PCR Feline Immunodeficiency virus (FIV) Feline Leukemia virus (FeLV)",
+    "PCR Mycoplasma haemofelis/ Haemobartonella felis (Feline Infectious Anaemia- FIA)",
+    "PCR Anaplasma phagocytophilum",
+    "PCR Anaplasma marginale / centrale",
+    "PCR Babesia felis",
+    "PCR Brucella spp.",
+    "PCR Feline Leptospira spp.",
+    "PCR Feline Rabies virus",
+    "PCR Equine Haemoprotozoal/ Rickettsial Panel",
+    "PCR Equine Neurological Panel",
+    "PCR Equine Viral Panel",
+    "PCR Equine Leptospira spp.",
+    "PCR Equine Herpesvirus",
+    "PCR Equine Herpesvirus-4 (EHV-4)",
+    "PCR Equine Herpesviral Panel",
+    "PCR Theileria equi",
+    "PCR Sarcocystis neurona",
+    "PCR Bovine Tuberculosis",
+    "PCR Infectious bovine rhinotracheitis (IBR) bovine herpesvirus-1",
+    "PCR Trypanosoma evansi",
+    "PCR Feline Respiratory Panel",
+    "PCR Feline Panleukopenia Virus (FPV) /Parvovirus",
+    "PCR Lumpy Skin Disease  (LSD) ",
+    "PCR Tuberculosis (TB)",
+    "West Nile virus (WNV)",
+    "Analytical Testing",
+    "Analytical Testing (Shelf life)",
+    "Hemorrhagic septicemia (HS) ",
+    "PCR Johne's disease (JD) Test",
+    "ELISA Brucellosis Test ",
+    "Ammonia",
+    "CMT",
+    "Leishmaniasis",
+    "Dirofilaria immitis (Heartworm)",
+    "Dirofilaria repens/D. hongkongensis"
+  ],
+  "Mode of Payment": [
+    "Cash",
+    "Online",
+    "Pending",
+    "Other"
+  ],
+  "priceList": [
+    [
+      "Haemogram/CBC",
+      500
+    ],
+    [
+      "Fecal Examination",
+      500
+    ],
+    [
+      "Skin Scrapping",
+      500
+    ],
+    [
+      "Urine - Routine",
+      500
+    ],
+    [
+      "Urine Protein: Creatinine Ratio",
+      500
+    ],
+    [
+      "Cross Matching per donar: including CBC of donor (CBC of recipient will be charged extra)",
+      600
+    ],
+    [
+      "Culture and Sensitivity (Aerobic Bacterial)",
+      900
+    ],
+    [
+      "Culture and Sensitivity (Fungal)",
+      1800
+    ],
+    [
+      "T4-Total",
+      400
+    ],
+    [
+      "T4-Free",
+      500
+    ],
+    [
+      "T3- Total",
+      400
+    ],
+    [
+      "TSH",
+      500
+    ],
+    [
+      "T. Panel-1 (T3, T4-Total, TSH)",
+      1200
+    ],
+    [
+      "T. Panel-2 (T4-Total, Free)",
+      800
+    ],
+    [
+      "Testosterone",
+      1100
+    ],
+    [
+      "Estrogen",
+      1100
+    ],
+    [
+      "Progesterone",
+      1100
+    ],
+    [
+      "Cytology:",
+      600
+    ],
+    [
+      "Histopathology",
+      1100
+    ],
+    [
+      "Vitamin B12",
+      750
+    ],
+    [
+      "Vitamin D3",
+      1750
+    ],
+    [
+      "Liver Function Test (LFT):",
+      600
+    ],
+    [
+      "Kidney Function Test (KFT):",
+      500
+    ],
+    [
+      "LFT & KFT",
+      1100
+    ],
+    [
+      "Pancreatic Function (PFT):",
+      500
+    ],
+    [
+      "Lipid Profile:",
+      600
+    ],
+    [
+      "Cardiac Enzymes:",
+      800
+    ],
+    [
+      "Full Profile:",
+      2000
+    ],
+    [
+      "Routine Biochemical Profile: ",
+      2200
+    ],
+    [
+      "Complete Profile:",
+      3800
+    ],
+    [
+      "Kidney-Lyte Profile:",
+      1400
+    ],
+    [
+      "Pre-operative Profile:",
+      1200
+    ],
+    [
+      "Geriatric Profile:",
+      1800
+    ],
+    [
+      "ALT/SGPT",
+      175
+    ],
+    [
+      "ALP (Alk Phos)",
+      175
+    ],
+    [
+      "BUN/ Urea",
+      175
+    ],
+    [
+      "Creatinine",
+      175
+    ],
+    [
+      "Bilirubin, Total",
+      175
+    ],
+    [
+      "Bilirubin, Direct",
+      175
+    ],
+    [
+      "Total Proteins",
+      175
+    ],
+    [
+      "Albumin",
+      175
+    ],
+    [
+      "Amylase",
+      250
+    ],
+    [
+      "Lipase",
+      250
+    ],
+    [
+      "Glucose",
+      175
+    ],
+    [
+      "Chol-Total",
+      175
+    ],
+    [
+      "Chol-LDL/Chol- HDL",
+      350
+    ],
+    [
+      "Triglycerides",
+      175
+    ],
+    [
+      "Creat Kinase",
+      200
+    ],
+    [
+      "CK-MB",
+      350
+    ],
+    [
+      "GGT",
+      250
+    ],
+    [
+      "Bile Acids-Total",
+      2000
+    ],
+    [
+      "LDH",
+      350
+    ],
+    [
+      "Uric Acid",
+      175
+    ],
+    [
+      "Phenobarb (Gardinal)",
+      1700
+    ],
+    [
+      "CRP",
+      700
+    ],
+    [
+      "Anti CCP",
+      2200
+    ],
+    [
+      "Cortisol-Random",
+      950
+    ],
+    [
+      "Electrolytes: (Sodium/ Potassium/Chlorides)",
+      900
+    ],
+    [
+      "Calcium",
+      175
+    ],
+    [
+      "Phosphorus",
+      175
+    ],
+    [
+      "Magnesium",
+      175
+    ],
+    [
+      "Bicarbonate",
+      500
+    ],
+    [
+      "Beucella RBPT",
+      400
+    ],
+    [
+      "D-dimer",
+      1400
+    ],
+    [
+      "Iron",
+      2250
+    ],
+    [
+      "Zinc",
+      2250
+    ],
+    [
+      "FLOTE",
+      2250
+    ],
+    [
+      "Sex Determination Test",
+      1200
+    ],
+    [
+      "Semen Culture",
+      900
+    ],
+    [
+      "Creatine Phosphokinase (CPK)",
+      350
+    ],
+    [
+      "Hba1c",
+      800
+    ],
+    [
+      "Fructosamine",
+      1300
+    ],
+    [
+      "FSH",
+      1000
+    ],
+    [
+      "LH",
+      800
+    ],
+    [
+      "SDMA ",
+      4200
+    ],
+    [
+      "Canine Pancreatic Lipase (CPL)",
+      1500
+    ],
+    [
+      "RA Factor (Rheumatoid arthritis) ",
+      700
+    ],
+    [
+      "Total iron",
+      800
+    ],
+    [
+      "Ferratin ",
+      1000
+    ],
+    [
+      "A1 & A2",
+      2500
+    ],
+    [
+      "Canine Distemper Virus Antigen (CDV Ag)",
+      1100
+    ],
+    [
+      "Canine Parvo Virus Antigen (CPV Ag)",
+      1100
+    ],
+    [
+      "Canine Brucella Antibody (Brucella canis Ab)",
+      1000
+    ],
+    [
+      "Canine Parvo/Corona/Giardia Antigen (CPV/CCV/Giardia Ag)",
+      1100
+    ],
+    [
+      "Canine Distemper & Adeno & Influenza Virus Antigen (CDV/CAV/CIV Ag) Combo",
+      1100
+    ],
+    [
+      "SNAP 4DX plus",
+      2200
+    ],
+    [
+      "PCR Canine Tick Fever Panel (10 Parasite)",
+      5500
+    ],
+    [
+      "PCR Canine Tick Fever Panel",
+      4500
+    ],
+    [
+      "PCR Canine Babesia Panel",
+      2500
+    ],
+    [
+      "PCR Mycoplasma haemocanis",
+      2000
+    ],
+    [
+      "PCR Canine Leptospira spp.",
+      3000
+    ],
+    [
+      "PCR Canine Rabies virus",
+      3000
+    ],
+    [
+      "PCR Canine Distemper virus (CDV)",
+      2500
+    ],
+    [
+      "PCR Canine Parvovirus-2",
+      2500
+    ],
+    [
+      "PCR Canine Herpesvirus",
+      2500
+    ],
+    [
+      "PCR Canine Diarrheal Panel",
+      5000
+    ],
+    [
+      "PCR Canine Respiratory / Kennel Cough",
+      5000
+    ],
+    [
+      "PCR Feline Diarrheal Panel",
+      5500
+    ],
+    [
+      "Feline Immunodeficiency Virus Antibody /Feline Leukemia Virus Antigen (FIV Ab/FeLV Ag) Combo",
+      1000
+    ],
+    [
+      "Toxoplasma IgG/IgM Antibody (TOXO Ab)",
+      900
+    ],
+    [
+      "PCR FELINE Tick Fever Panel",
+      3000
+    ],
+    [
+      "PCR Feline Infectious Peritonitis (FIP)",
+      2500
+    ],
+    [
+      "PCR Feline Parvovirus",
+      2500
+    ],
+    [
+      "PCR Feline Immunodeficiency virus (FIV) Feline Leukemia virus (FeLV)",
+      2500
+    ],
+    [
+      "PCR Mycoplasma haemofelis/ Haemobartonella felis (Feline Infectious Anaemia- FIA)",
+      2000
+    ],
+    [
+      "PCR Anaplasma phagocytophilum",
+      2000
+    ],
+    [
+      "PCR Anaplasma marginale / centrale",
+      1500
+    ],
+    [
+      "PCR Babesia felis",
+      2000
+    ],
+    [
+      "PCR Brucella spp.",
+      2000
+    ],
+    [
+      "PCR Feline Leptospira spp.",
+      3000
+    ],
+    [
+      "PCR Feline Rabies virus",
+      3000
+    ],
+    [
+      "PCR Equine Haemoprotozoal/ Rickettsial Panel",
+      4500
+    ],
+    [
+      "PCR Equine Neurological Panel",
+      4500
+    ],
+    [
+      "PCR Equine Viral Panel",
+      2500
+    ],
+    [
+      "PCR Equine Leptospira spp.",
+      3000
+    ],
+    [
+      "PCR Equine Herpesvirus",
+      2500
+    ],
+    [
+      "PCR Equine Herpesvirus-4 (EHV-4)",
+      2800
+    ],
+    [
+      "PCR Equine Herpesviral Panel",
+      3500
+    ],
+    [
+      "PCR Theileria equi",
+      2000
+    ],
+    [
+      "PCR Sarcocystis neurona",
+      2500
+    ],
+    [
+      "PCR Bovine Tuberculosis",
+      2000
+    ],
+    [
+      "PCR Infectious bovine rhinotracheitis (IBR) bovine herpesvirus-1",
+      2000
+    ],
+    [
+      "PCR Trypanosoma evansi",
+      2000
+    ],
+    [
+      "PCR Feline Respiratory Panel",
+      4500
+    ],
+    [
+      "PCR Feline Panleukopenia Virus (FPV) /Parvovirus",
+      2500
+    ],
+    [
+      "PCR Lumpy Skin Disease  (LSD) ",
+      2000
+    ],
+    [
+      "PCR Tuberculosis (TB)",
+      2500
+    ],
+    [
+      "West Nile virus (WNV)",
+      2200
+    ],
+    [
+      "Hemorrhagic septicemia (HS) ",
+      1500
+    ],
+    [
+      "PCR Johne's disease (JD) Test",
+      2000
+    ],
+    [
+      "ELISA Brucellosis Test ",
+      650
+    ],
+    [
+      "Ammonia",
+      1000
+    ],
+    [
+      "CMT",
+      400
+    ],
+    [
+      "Leishmaniasis",
+      2500
+    ],
+    [
+      "Dirofilaria immitis (Heartworm)",
+      2000
+    ],
+    [
+      "Dirofilaria repens/D. hongkongensis",
+      2000
+    ]
+  ]
+};
+</script>
+
+</head>
+
+<style>
+    input:focus {
+        font-size: 16px !important
+    }
+
+    .nav-container {
+        display: flex;
+
+    }
+
+    .btn-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem
+    }
+
+    @media only screen and (max-width: 500px) {
+        .nav-container {
+            display: grid;
+            justify-content: center;
+        }
+
+        .caseNumberAlign {
+            top: -2rem !important;
+        }
+
+        .btn-container {
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+
+        .img1 {
+            display: block;
+        }
+
+        .img2 {
+            display: none;
+        }
+
+        .do_not_show {
+            display: none;
+        }
+
+        .col.s3 {
+            display: none;
+        }
+
+        .adapt_Mobile {
+            width: 100% !important;
+        }
+
+        .mobile_major_card {
+            padding: 15px 30px 0px 30px !important;
+        }
+    }
+
+    @media only screen and (min-width: 500px) {
+
+        .img1 {
+            display: none;
+        }
+
+        .img2 {
+            display: block;
+        }
+    }
+
+    #otherRel {
+        display: none;
+    }
+
+    .card {
+        background: #fff;
+        color: #000;
+        font-weight: 700;
+        border-radius: 10px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+        margin: 0px;
+    }
+</style>
+
+<body
+    style="background-image: url('https://i.ibb.co/L8xnBhB/imageedit-1-7744562711.jpg');background-size: cover; background-repeat: no-repeat;">
+
+    <div class="container" style="padding-top : 25px">
+        <div class="row">
+
+            <form method="post" id="infoForm" class="col s12">
+
+                <div class="container">
+                    <div class="row">
+
+                        <center>
+
+                            <div class="container col s12"
+                                style="border-radius: 15px; padding: 10px 10px 10px 10px; color:white;">
+
+                                <div class="container z-depth-3 y-depth-3 x-depth-3 col s12"
+                                    style="color: Black; border-radius: 15px; padding: 10px 10px 10px 10px; background: rgba(255, 255, 255, 1.0);">
+
+                                    <div class="col s12"
+                                        style="display: flex; align-items: center; justify-content: center;">
+                                        <section>
+                                            <img class="img1" src="https://i.ibb.co/1r8F1qz/Mobile-F.png" width="100%"
+                                                border="0" style="border-radius: 15px;">
+
+                                            <img class="img2" src="https://i.ibb.co/wrZGPBW/1.png" alt="Banner"
+                                                width="100%" border="0" style="border-radius: 15px;">
+                                        </section>
+                                    </div>
+
+                                </div>
+
+                                <div id="loader_div"
+                                    class="col s12 z-depth-3 y-depth-3 x-depth-3 grey black-text lighten-4 row"
+                                    style="border-radius: 15px; padding: 32px 48px 32px 48px; border: 1px; margin-top: 20px; height: 70vh;
+                                    align-items: center;
+                                    display: none;
+                                    justify-content: center;">
+                                    <div class="preloader-wrapper active">
+                                        <div class="spinner-layer spinner-red-only">
+                                            <div class="circle-clipper left">
+                                                <div class="circle"></div>
+                                            </div>
+                                            <div class="gap-patch">
+                                                <div class="circle"></div>
+                                            </div>
+                                            <div class="circle-clipper right">
+                                                <div class="circle"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="form_div"
+                                    class="col s12 z-depth-3 y-depth-3 x-depth-3 grey black-text lighten-4 row mobile_major_card"
+                                    style="border-radius: 15px; display: inline-block; padding: 32px 48px 0px 48px; border: 1px; margin-top: 20px;">
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class="input-field col s12">
+                                            <input id="name_of_owner" type="text" class="validate" required>
+                                            <label for="name_of_owner">NAME OF OWNER</label>
+                                        </div>
+                                    </div>
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class="input-field col s12">
+                                            <input id="pet_name" type="text" class="validate">
+                                            <label for="pet_name">PET NAME</label>
+                                        </div>
+                                    </div>
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class='input-field col s3'>
+                                            <p style="text-align: left; color: black;">SPECIES :</p>
+                                        </div>
+                                        <div class='input-field col s9 adapt_Mobile'>
+                                            <select id="species" class="browser-default card">
+                                                <option value="" disabled selected>Choose species</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div id="species_other_div" class="input-field col s12" style="display: none;">
+                                            <input id="species_other" type="text" class="validate" required>
+                                            <label for="species_other">Species Other</label>
+                                        </div>
+                                    </div>
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class="input-field col s12">
+                                            <input id="breed" type="text" class="validate" required>
+                                            <label for="breed">Breed</label>
+                                        </div>
+                                    </div>
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class='input-field col s3'>
+                                            <p style="text-align: left; color: black;">Gender/Age :</p>
+                                        </div>
+                                        <div class='input-field col s9 adapt_Mobile'>
+                                            <select id="gender_age" class="browser-default card">
+                                                <option value="" disabled selected>Choose gender/age</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div id="gender_age_other_div" class="input-field col s12"
+                                            style="display: none;">
+                                            <input id="gender_age_other" type="text" class="validate">
+                                            <label for="gender_age_other">Gender/Age Other</label>
+                                        </div>
+                                    </div>
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class='input-field col s3'>
+                                            <p style="text-align: left; color: black;">REF.BY.DOCTOR :</p>
+                                        </div>
+                                        <div class='input-field col s9 adapt_Mobile'>
+                                            <select id="ref_by_doctor" class="browser-default card">
+                                                <option value="" disabled selected>Choose doctor</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div id="ref_by_doctor_other_div" class="input-field col s12"
+                                            style="display: none;">
+                                            <input id="ref_by_doctor_other" type="text" class="validate" required>
+                                            <label for="ref_by_doctor_other">REF.BY.DOCTOR Other</label>
+                                        </div>
+                                    </div>
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class='input-field col s3'>
+                                            <p style="text-align: left; color: black;">LOCATION :</p>
+                                        </div>
+                                        <div class='input-field col s9 adapt_Mobile'>
+                                            <select id="location" class="browser-default card">
+                                                <option value="" disabled selected>Choose location</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div id="location_other_div" class="input-field col s12" style="display: none;">
+                                            <input id="location_other" type="text" class="validate" required>
+                                            <label for="location_other">Location Other</label>
+                                        </div>
+                                    </div>
+
+
+                                    <div class='row forMobile card' style="margin-bottom: 20px; margin-top: 1rem; width: inherit; background-color: #fff;
+                                    padding: 1rem 2rem 2rem 2rem;">
+                                        <div class='input-field col s12'>
+                                            <p style="font-weight: 700; margin-bottom: 0px; margin-top: 0px;">TESTS
+                                                REQUIRED
+                                            </p>
+                                        </div>
+                                        <span class="input-field">
+                                            <input type="text" placeholder="Test Name here" class="test_name" />
+                                        </span>
+
+                                        <span class="add_test">
+                                            <a class="card adapt_Mobile"
+                                                style="display: flex; justify-content: center; background-color: #e72828; width: 20%; font-size: 20px; font-weight:900; margin-top: 1rem; padding-bottom: 5px; color: #fff;"
+                                                href="#addtest">+</a>
+                                        </span>
+                                    </div>
+
+
+                                    <div class="row card"
+                                        style="margin-top: 1rem; margin-bottom: 1rem; width: inherit;">
+                                        <div class="col s5" style="border-right: solid 1px; border-color: #d6d9db;height: 50px; align-items: center; justify-content: center; display: flex; border-top-left-radius: 10px;
+                                        border-bottom-left-radius: 10px;">TOTAL</div>
+                                        <div id="total_price" class="col s7" style="height: 50px; align-items: center; justify-content: center; display: flex; border-top-right-radius: 10px;
+                                        border-bottom-right-radius: 10px;">₹ 0</div>
+                                    </div>
+
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class='input-field col s3'>
+                                            <p style="text-align: left; color: black;">Mode of Payment :</p>
+                                        </div>
+                                        <div class='input-field col s9 adapt_Mobile'>
+                                            <select id="mode_of_payment" class="browser-default card">
+                                                <option value="" disabled selected>Choose Payment Mode</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div id="mode_of_payment_other_div" class="input-field col s12"
+                                            style="display: none;">
+                                            <input id="mode_of_payment_other" type="text" class="validate" required>
+                                            <label for="mode_of_payment_other">Mode of Payment Other</label>
+                                        </div>
+                                    </div>
+
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class="input-field col s12">
+                                            <input id="history_remark" type="text" class="validate">
+                                            <label for="history_remark">HISTORY/REMARK</label>
+                                        </div>
+                                    </div>
+
+
+                                    <div class='row forMobile' style="margin-bottom: 0px;">
+                                        <div class="input-field col s12">
+                                            <input id="owner_mobile" type="text" class="validate">
+                                            <label for="owner_mobile">Owner Mobile</label>
+                                        </div>
+                                    </div>
+
+                                    &nbsp;
+
+                                    <div class="row btn-container">
+
+                                        <div>
+
+                                            <a style="width: 100%; background-color:  #7a7a7a; color: #fff; border-radius: 5px; font-weight: 700;"
+                                                class="waves-effect waves-light btn" id="resetFrom" onclick="reset()"><i
+                                                    class="material-icons right">autorenew</i>Reset</a>
+
+                                        </div>
+
+                                        <div>
+
+                                            <a href="#" onclick="check_filled_data()"
+                                                style="width: 100%; background-color:  #e72828; color: #fff; border-radius: 5px;font-weight: 700;"
+                                                class="waves-effect waves-light btn" id="previewBtn"><i
+                                                    class="material-icons right">aspect_ratio</i>Submit</a>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div id="modal11" style="border-radius: 15px;" class="modal">
+                                        <div class="modal-content">
+                                            <h4 style="color: Black;">Confirmation</h4>
+                                            <br>
+                                            <p>Clicking "Confirm" button below will submit the Data!</p>
+                                        </div>
+
+                                        <div class="modal-footer">
+                                            <a class="modal-close waves-effect waves-red btn-flat">Cancel</a>
+                                            <a onclick="submitData()"
+                                                class="modal-close waves-effect waves-green btn-flat" id="submitForm"><i
+                                                    class="material-icons right">send</i>Confirm</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <div
+                                style="border-radius: 15px; padding: 10px 10px 10px 10px; color:white; background: rgba(0, 0, 0, 0.);">
+                            </div>
+                        </center>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <script type="text/javascript">
+
+        $('#species').change(function () {
+
+            let currentValue = $(this).val();
+
+            if (currentValue == "Other") {
+                $("#species_other_div").show();
+                $("#species_other").focus();
+            }
+            else {
+                $("#species_other_div").hide();
+            }
+
+        });
+
+        $('#gender_age').change(function () {
+
+            let currentValue = $(this).val();
+
+            if (!currentValue.includes("Choose")) {
+                $("#gender_age_other_div").show();
+                $("#gender_age_other").focus();
+            }
+            else {
+                $("#gender_age_other_div").hide();
+            }
+
+        });
+
+        $('#ref_by_doctor').change(function () {
+
+            let currentValue = $(this).val();
+
+            if (currentValue == "Other") {
+                $("#ref_by_doctor_other_div").show();
+                $("#ref_by_doctor_other").focus();
+            }
+            else {
+                $("#ref_by_doctor_other_div").hide();
+            }
+
+        });
+
+        $('#location').change(function () {
+
+            let currentValue = $(this).val();
+
+            if (currentValue == "Other") {
+                $("#location_other_div").show();
+                $("#location_other").focus();
+            }
+            else {
+                $("#location_other_div").hide();
+            }
+
+        });
+
+        $('#mode_of_payment').change(function () {
+
+            let currentValue = $(this).val();
+
+            if (currentValue == "Other") {
+                $("#mode_of_payment_other_div").show();
+                $("#mode_of_payment_other").focus();
+            }
+            else {
+                $("#mode_of_payment_other_div").hide();
+            }
+
+        });
+
+        $(document).ready(function () {
+            $('.modal').modal();
+        });
+
+    </script>
+
+    <script type="text/javascript">
+
+        const addTestButton = document.querySelector('.add_test > a');
+
+        addTestButton.onclick = event => {
+            event.preventDefault();
+
+            let inputs = document.querySelectorAll('.test_name'),
+                lastInput = inputs[inputs.length - 1],
+                addItems = true;
+
+            [].map.call(inputs, input => {
+                if (!input.value) {
+                    addItems = false;
+                    emptyInputError(input);
+                }
+            });
+
+            if (addItems) {
+                let listNode = document.createElement("span");
+                let inputNode = document.createElement("input");
+                inputNode.classList.add('test_name');
+                inputNode.placeholder = "Test name here";
+                listNode.style.display = "none";
+                listNode.classList.add('awaiting-init');
+                listNode.classList.add('input-field');
+                listNode.appendChild(inputNode);
+
+                lastInput.parentNode.after(listNode);
+                setTimeout(() => {
+                    let awaitInit = document.querySelector('.awaiting-init');
+                    slideDown(awaitInit);
+                    awaitInit.classList.remove('awaiting-init');
+                }, 100);
+
+                setTestListAutocomplete();
+                update_total_amount();
+            } else {
+                console.log('Unable to add field. One or more is empty.');
+            }
+
+        }
+
+        const emptyInputError = childEl => {
+            window.alert("Please input test first!");
+        }
+
+        let slideDown = (target, duration = 250) => {
+            // target.style.removeProperty('display');
+            let display = window.getComputedStyle(target).display;
+
+            if (display === 'none')
+                display = 'flex';
+
+            target.style.display = display;
+            let height = target.offsetHeight;
+            target.style.overflow = 'hidden';
+            target.style.height = 0;
+            target.style.paddingTop = 0;
+            target.style.paddingBottom = 0;
+            target.style.marginTop = 0;
+            target.style.marginBottom = 0;
+            target.offsetHeight;
+            target.style.boxSizing = 'border-box';
+            target.style.transitionProperty = "height, margin, padding";
+            target.style.transitionDuration = duration + 'ms';
+            target.style.height = height + 'px';
+            target.style.removeProperty('padding-top');
+            target.style.removeProperty('padding-bottom');
+            target.style.removeProperty('margin-top');
+            target.style.removeProperty('margin-bottom');
+            window.setTimeout(() => {
+                target.style.removeProperty('height');
+                target.style.removeProperty('overflow');
+                target.style.removeProperty('transition-duration');
+                target.style.removeProperty('transition-property');
+            }, duration);
+        }
+
+    </script>
+
+    <script>
+
+        const scriptURL1 = 'https://script.google.com/macros/s/AKfycbwwBiSfTrXm1Rs7Oagf5p2ZFv3sAjxZJSODeK5-lwgVT5fW9n4VU2OyC1ZBkfsWL3_q/exec';
+
+        const form = document.forms['infoForm'];
+
+        var objData;
+        var priceList;
+        var speciesList;
+        var genderAgeList;
+        var refByDoctorList;
+        var locationList;
+        var modeofPaymentList;
+        var testList;
+        var testListAutocomplete = {};
+        var selectedTests;
+
+        $(document).ready(function () {
+
+            Promise.resolve({ json: () => Promise.resolve(window.PVD_EMBEDDED_DATA) })
+                .then((response) => response.json())
+                .then((json) => {
+
+                    objData = json;
+                    priceList = json?.priceList;
+                    speciesList = json?.Species;
+                    genderAgeList = json['Gender/Age'];
+                    refByDoctorList = json['REF.BY.DOCTOR'];
+                    locationList = json?.LOCATION;
+                    testList = json["NAME OF TEST"];
+                    modeofPaymentList = ['Cash', 'Online - Razorpay Link', 'Online - SBI UPI / Gateway', 'Pending', 'Other'];
+                    testList.map(x => testListAutocomplete[x] = null);
+
+                    setTestListAutocomplete();
+                    fillDropdowns();
+                    update_total_amount();
+
+                    // $("#loader_div").hide();
+                    // $("#form_div").show();
+
+                })
+                .catch((error) => console.error("Error!", error.message));
+
+        });
+
+
+        function setTestListAutocomplete() {
+            let data = testListAutocomplete;
+            $("input.test_name").autocomplete({
+                data,
+            });
+        }
+
+
+        function fillDropdowns() {
+
+            fill_species_dropdown();
+            fill_gender_age_dropdown();
+            fill_ref_by_doctor_dropdown();
+            fill_location_dropdown();
+            fill_mode_of_payment_dropdown();
+
+        }
+
+
+        function fill_species_dropdown() {
+            let innerHtml = `<option value="" disabled selected>Choose species</option>`;
+            for (let opt of speciesList) {
+                innerHtml += `<option value="${opt}">${opt}</option>`;
+            }
+            $("#species").html(innerHtml);
+        }
+
+
+        function fill_gender_age_dropdown() {
+            let innerHtml = `<option value="" disabled selected>Choose gender/age</option>`;
+            for (let opt of genderAgeList) {
+                innerHtml += `<option value="${opt}">${opt}</option>`;
+            }
+            $("#gender_age").html(innerHtml);
+        }
+
+
+        function fill_ref_by_doctor_dropdown() {
+            let innerHtml = `<option value="" disabled selected>Choose doctor</option>`;
+            for (let opt of refByDoctorList) {
+                innerHtml += `<option value="${opt}">${opt}</option>`;
+            }
+            $("#ref_by_doctor").html(innerHtml);
+        }
+
+
+        function fill_location_dropdown() {
+            let innerHtml = `<option value="" disabled selected>Choose location</option>`;
+            for (let opt of locationList) {
+                innerHtml += `<option value="${opt}">${opt}</option>`;
+            }
+            $("#location").html(innerHtml);
+        }
+
+
+        function fill_mode_of_payment_dropdown() {
+            let innerHtml = `<option value="" disabled selected>Choose Payment Mode</option>`;
+            for (let opt of modeofPaymentList) {
+                innerHtml += `<option value="${opt}">${opt}</option>`;
+            }
+            $("#mode_of_payment").html(innerHtml);
+        }
+
+
+        function update_total_amount() {
+            $('.test_name').change(function () {
+                selectedTests = $('.test_name').map((_, el) => el.value).get().map(x => x.toLowerCase().trim()).filter(z => z != "");
+                if (selectedTests.length == 0) {
+                    $('#total_price').html(`₹ 0`);
+                }
+                else {
+                    $('#total_price').html(calculate_total_price());
+                }
+            });
+        }
+
+
+        function calculate_total_price() {
+
+            var priceListHere = priceList.map(x => x[1]);
+            var testNames = priceList.map(x => x[0].toLowerCase().trim());
+
+            var sum = 0;
+            var ind = 0;
+
+            selectedTests.forEach((test, i) => {
+
+                ind = testNames.indexOf(test);
+
+                if (ind > -1) {
+                    sum += priceListHere[ind];
+                }
+
+            });
+
+            return `₹ ${sum}`;
+
+        }
+
+    </script>
+
+    <script type="text/javascript">
+
+        const filled_data = {};
+
+        function check_filled_data() {
+
+            let name_of_owner = $("#name_of_owner").val().trim();
+            let pet_name = $("#pet_name").val().trim();
+
+            let species = $("#species :selected").val().trim();
+            let species_other = $("#species_other").val().trim();
+
+            let breed = $("#breed").val().trim();
+
+            let gender_age = $("#gender_age :selected").val().trim();
+            let gender_age_other = $("#gender_age_other").val().trim();
+
+            let ref_by_doctor = $("#ref_by_doctor :selected").val().trim();
+            let ref_by_doctor_other = $("#ref_by_doctor_other").val().trim();
+
+            let location = $("#location :selected").val().trim();
+            let location_other = $("#location_other").val().trim();
+
+            let testsSelected = $('.test_name').map((_, el) => el.value).get().map(x => x.toLowerCase().trim()).filter(z => z != "");
+
+            let mode_of_payment = $("#mode_of_payment :selected").val().trim();
+            let mode_of_payment_other = $("#mode_of_payment_other").val().trim();
+
+            let history_remark = $("#history_remark").val().trim();
+            let owner_mobile = $("#owner_mobile").val().trim();
+
+            if (name_of_owner == "") {
+                window.alert("💡 Please fill 'Name of Owner' !!!");
+                $("#name_of_owner").focus();
+                return;
+            }
+            else if (species == "") {
+                window.alert("💡 Please select 'Species' !!!");
+                $("#species").focus();
+                return;
+            }
+            else if (species == "Other" && species_other == "") {
+                window.alert("💡 Please fill 'Species' !!!");
+                $("#species_other").focus();
+                return;
+            }
+            else if (breed == "") {
+                window.alert("💡 Please fill 'Breed' !!!");
+                $("#breed").focus();
+                return;
+            }
+            else if (ref_by_doctor == "") {
+                window.alert("💡 Please select 'REF.BY.DOCTOR' !!!");
+                $("#ref_by_doctor").focus();
+                return;
+            }
+            else if (ref_by_doctor == "Other" && ref_by_doctor_other == "") {
+                window.alert("💡 Please fill 'REF.BY.DOCTOR' !!!");
+                $("#ref_by_doctor_other").focus();
+                return;
+            }
+            else if (location == "") {
+                window.alert("💡 Please select 'Location' !!!");
+                $("#location").focus();
+                return;
+            }
+            else if (location == "Other" && location_other == "") {
+                window.alert("💡 Please fill 'Location' !!!");
+                $("#location_other").focus();
+                return;
+            }
+            else if (testsSelected.length == 0) {
+                window.alert("🐞 No Test Selected !!!");
+                return;
+            }
+            else if (mode_of_payment == "") {
+                window.alert("💡 Please select 'Mode of Payment' !!!");
+                $("#mode_of_payment").focus();
+                return;
+            }
+            else if (mode_of_payment == "Other" && mode_of_payment_other == "") {
+                window.alert("💡 Please fill 'Mode of Payment' !!!");
+                $("#mode_of_payment_other").focus();
+                return;
+            }
+
+            set_filled_data();
+
+            $("#modal11").modal("open");
+
+        }
+
+        function set_filled_data() {
+
+            let name_of_owner = $("#name_of_owner").val().trim();
+            filled_data["name_of_owner"] = name_of_owner;
+
+            let pet_name = $("#pet_name").val().trim();
+            filled_data["pet_name"] = pet_name;
+
+            let species = $("#species :selected").val().trim();
+            let species_other = $("#species_other").val().trim();
+            filled_data["species"] = species == "Other" ? species_other : species;
+
+            let breed = $("#breed").val().trim();
+            filled_data["breed"] = breed;
+
+            let gender_age = $("#gender_age :selected").val().trim();
+            let gender_age_other = $("#gender_age_other").val().trim();
+            filled_data["gender_age"] = gender_age_other == "" ? gender_age : `${gender_age}, ${gender_age_other}`;
+
+            let ref_by_doctor = $("#ref_by_doctor :selected").val().trim();
+            let ref_by_doctor_other = $("#ref_by_doctor_other").val().trim();
+            filled_data["ref_by_doctor"] = ref_by_doctor == "Other" ? ref_by_doctor_other : ref_by_doctor;
+
+            let location = $("#location :selected").val().trim();
+            let location_other = $("#location_other").val().trim();
+            filled_data["location"] = location == "Other" ? location_other : location;
+
+            let testsSelected = $('.test_name').map((_, el) => el.value).get().map(x => x.trim()).filter(z => z != "");
+            filled_data["testsSelected"] = testsSelected.join("; ");
+
+            filled_data["total"] = (calculate_total_price()).replace("₹ ", "");
+
+            let mode_of_payment = $("#mode_of_payment :selected").val().trim();
+            let mode_of_payment_other = $("#mode_of_payment_other").val().trim();
+            filled_data["mode_of_payment"] = mode_of_payment == "Other" ? mode_of_payment_other : mode_of_payment;
+
+            let history_remark = $("#history_remark").val().trim();
+            filled_data["history_remark"] = history_remark;
+
+            let owner_mobile = $("#owner_mobile").val().trim();
+            filled_data["owner_mobile"] = owner_mobile;
+
+        }
+
+        function submitData(e) {
+    $("#loader_div").css("display", "flex");
+    $("#form_div").hide();
+
+    const payload = {
+      ...filled_data,
+      lab_hub: $("#lab_hub").val(),
+      assigned_agent: $("#assigned_agent").val().trim(),
+      order_status: $("#order_status").val(),
+      unactioned_reason: $("#unactioned_reason").val()
+    };
+
+    fetch('https://pvd-api-142133401500.asia-south1.run.app/api/orders/create', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+    .then(r => r.json())
+    .then(res => {
+      $("#loader_div").hide();
+      $("#form_div").show();
+      if (res.ok) {
+        alert("✅ Order Registered!\n\nOrder ID: " + res.orderId + "\nHub: " + payload.lab_hub + "\nAmount: ₹" + payload.total + " (" + payload.mode_of_payment + ")\nWhatsApp confirmation triggered.");
+        window.location.reload();
+      } else {
+        alert("⚠️ Error saving order: " + (res.error || "Unknown error"));
+      }
+    })
+    .catch(err => {
+      $("#loader_div").hide();
+      $("#form_div").show();
+      alert("⚠️ Network error: " + err.message);
+    });
+  })
+                .catch(error => console.error('Error!', error.message))
+
+        }
+
+        function reset() {
+            document.getElementById("infoForm").reset();
+        }
+
+    </script>
+
+</body>
+
+</html>
