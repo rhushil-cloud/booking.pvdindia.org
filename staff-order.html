@@ -1516,7 +1516,14 @@ window.PVD_EMBEDDED_DATA = {
 
             set_filled_data();
 
-            $("#modal11").modal("open");
+            const summary = "Confirm PVD Order?\n\n" +
+    "Owner: " + filled_data["name_of_owner"] + "\n" +
+    "Patient: " + (filled_data["pet_name"] || "-") + " (" + filled_data["species"] + ")\n" +
+    "Doctor: " + filled_data["ref_by_doctor"] + "\n" +
+    "Hub / Location: " + $("#lab_hub").val() + " / " + filled_data["location"] + "\n" +
+    "Tests: " + filled_data["testsSelected"] + "\n" +
+    "Total: ₹" + filled_data["total"] + " (" + filled_data["mode_of_payment"] + ")";
+  if (window.confirm(summary)) { submitData(); }
 
         }
 
