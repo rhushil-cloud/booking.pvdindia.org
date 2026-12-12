@@ -28,7 +28,47 @@
             <form method="post" id="infoForm" class="col s12">
 
                 <div class="container">
-                    <div class="row">
+                    
+<div class="row" style="background:#f0f7ff; padding:16px; border-radius:8px; border-left:4px solid #1565c0; margin:18px 0;">
+  <div class="col s12" style="margin-bottom:10px;">
+    <strong style="color:#1565c0; font-size:13px; letter-spacing:0.5px;">⚙️ OPERATIONS &amp; LOCATION HUB TRACKING</strong>
+  </div>
+  <div class="col s12 m6" style="margin-bottom:12px;">
+    <label style="font-weight:bold; color:#333; display:block; margin-bottom:4px;">LAB HUB (FINANCIAL SPLIT) :</label>
+    <select id="lab_hub" class="browser-default card" style="margin:0;">
+      <option value="Hub 1 - Pune / Manjari" selected>Hub 1 — Pune / Manjari Lab</option>
+      <option value="Hub 2 - Chakan / Outstation">Hub 2 — Chakan / Outstation Hub</option>
+    </select>
+  </div>
+  <div class="col s12 m6" style="margin-bottom:12px;">
+    <label style="font-weight:bold; color:#333; display:block; margin-bottom:4px;">ASSIGNED PICKUP AGENT :</label>
+    <input id="assigned_agent" type="text" placeholder="City phlebotomist / pickup staff name" style="margin:0;">
+  </div>
+  <div class="col s12 m6" style="margin-bottom:8px;">
+    <label style="font-weight:bold; color:#333; display:block; margin-bottom:4px;">ORDER STAGE :</label>
+    <select id="order_status" class="browser-default card" style="margin:0;" onchange="document.getElementById('reason_box').style.display = this.value === 'Not Actioned' ? 'block' : 'none'">
+      <option value="Registered" selected>1. Registered (New Order)</option>
+      <option value="Pickup Assigned">2. Pickup Assigned</option>
+      <option value="Sample Collected">3. Sample Collected</option>
+      <option value="Lab Processing">4. Lab Processing</option>
+      <option value="Report Submitted">5. Report Submitted (Actioned)</option>
+      <option value="Not Actioned">6. Not Actioned / Delayed</option>
+    </select>
+  </div>
+  <div id="reason_box" class="col s12 m6" style="display:none; margin-bottom:8px;">
+    <label style="font-weight:bold; color:#c62828; display:block; margin-bottom:4px;">NOT ACTIONED REASON :</label>
+    <select id="unactioned_reason" class="browser-default card" style="margin:0;">
+      <option value="">Select reason...</option>
+      <option value="Owner Unavailable">Owner Unavailable</option>
+      <option value="Animal Not Fasted / Rescheduled">Animal Not Fasted / Rescheduled</option>
+      <option value="Pickup Agent Delay">Pickup Agent Delay</option>
+      <option value="Payment Pending / Declined">Payment Pending / Declined</option>
+      <option value="Duplicate / Cancelled">Duplicate / Cancelled</option>
+    </select>
+  </div>
+</div>
+
+<div class="row">
 
                         <center>
 
