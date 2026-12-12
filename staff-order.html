@@ -8,37 +8,33 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
   <style>
     body {
-      background: linear-gradient(rgba(245, 248, 250, 0.92), rgba(245, 248, 250, 0.92)),
+      background: linear-gradient(rgba(245, 248, 250, 0.90), rgba(245, 248, 250, 0.90)),
                   url('https://pvdindia.netlify.app/bg.jpg') center/cover fixed no-repeat;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-    .main-wrap { max-width: 820px; margin: 18px auto 40px; padding: 0 12px; }
+    .main-wrap { max-width: 820px; margin: 16px auto 40px; padding: 0 12px; }
     .header-card {
       background: #fff;
       border-radius: 12px;
-      padding: 18px 22px;
-      border-top: 5px solid #c62828;
+      padding: 14px 18px 10px;
       box-shadow: 0 4px 16px rgba(0,0,0,0.08);
       margin-bottom: 18px;
-    }
-    .brand-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .brand-title { font-size: 19px; font-weight: 800; color: #b71c1c; letter-spacing: 0.3px; }
-    .brand-sub { font-size: 13px; color: #37474f; font-weight: 600; margin-top: 2px; }
-    .brand-contact { text-align: right; font-size: 13px; color: #1565c0; font-weight: 700; }
-    .species-strip {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px dashed #cfd8dc;
       text-align: center;
+    }
+    .header-card img.main-banner {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .animal-strip {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #cfd8dc;
       font-size: 13px;
-      color: #455a64;
+      color: #37474f;
       font-weight: 600;
+      letter-spacing: 0.3px;
     }
     .form-card {
       background: #fff;
@@ -83,25 +79,16 @@
   <div class="main-wrap">
     <!-- SUCCESS CONFIRMATION BANNER -->
     <div id="order_success_banner" style="display:none; margin-bottom:18px; padding:18px 20px; background:#e8f5e9; border:2px solid #2e7d32; border-radius:10px; color:#1b5e20;">
-      <h6 style="margin:0 0 8px; font-weight:800; font-size:17px;">✅ Order Registered Successfully!</h6>
+      <h6 style="margin:0 0 8px; font-weight:800; font-size:17px;">✅ Order Registered & Dispatched!</h6>
       <div id="order_success_details" style="font-size:14px; line-height:1.6;"></div>
       <button type="button" class="btn green darken-2" style="margin-top:12px;" onclick="window.location.reload()">+ Create Another Order</button>
     </div>
 
-    <!-- CLEAN SINGLE HEADER CARD -->
+    <!-- ORIGINAL PVD / CHAITANYA / VERITY VET BANNER + MULTI-SPECIES STRIP -->
     <div class="header-card">
-      <div class="brand-row">
-        <div>
-          <div class="brand-title">PIONEER IN VETERINARY DIAGNOSTICS (PVD)</div>
-          <div class="brand-sub">Chaitanya Laboratories &bull; Verity Vet Laboratories &bull; <em>Together Serving Nation by serving Animal</em></div>
-        </div>
-        <div class="brand-contact">
-          <div>www.pvdindia.org</div>
-          <div>9082245254</div>
-        </div>
-      </div>
-      <div class="species-strip">
-        🐄 🐕 🐈 🐎 🐐 🐇 🐓 &nbsp; Advanced Multi-Species Veterinary Diagnostics &amp; Sample Intake Portal
+      <img class="main-banner" src="https://pvdindia.netlify.app/banner.png" onerror="this.src='https://pvdindia.netlify.app/logo.png'" alt="Pioneer in Veterinary Diagnostics — Chaitanya & Verity Vet Laboratories">
+      <div class="animal-strip">
+        🐄 &nbsp; 🐎 &nbsp; 🐕 &nbsp; 🐈 &nbsp; 🐐 &nbsp; 🐇 &nbsp; 🐖 &nbsp; 🐓 &nbsp; 🦆 &nbsp; | &nbsp; Multi-Species Veterinary Diagnostics &amp; Live Dispatch Portal
       </div>
     </div>
 
@@ -177,9 +164,9 @@
           <span id="total_price">₹ 0</span>
         </div>
 
-        <!-- OPERATIONS & LOCATION HUB TRACKING -->
+        <!-- OPERATIONS & LIVE AGENT DISPATCH -->
         <div class="ops-box">
-          <div class="ops-title">⚙️ OPERATIONS &amp; LOCATION HUB TRACKING</div>
+          <div class="ops-title">⚙️ OPERATIONS, LIVE AGENT DISPATCH &amp; SLA TRACKING</div>
           <div class="row" style="margin-bottom:0;">
             <div class="col s12 m6" style="margin-bottom:12px;">
               <span class="field-label">Lab Hub (Financial Split)</span>
@@ -189,18 +176,26 @@
               </select>
             </div>
             <div class="col s12 m6" style="margin-bottom:12px;">
-              <span class="field-label">Assigned Pickup Agent</span>
-              <input id="assigned_agent" type="text" placeholder="City phlebotomist / pickup staff" style="background:#fff; border:1px solid #cfd8dc; border-radius:6px; height:40px; padding:0 10px; box-sizing:border-box;">
+              <span class="field-label">Assigned Pickup Agent (Live List)</span>
+              <select id="agent_select" class="browser-default" onchange="onAgentSelectChange(this)">
+                <option value="Priya|9021519034" selected>Priya (9021519034) — Hub 1</option>
+                <option value="">Unassigned</option>
+                <option value="MANUAL">+ Enter New / Ad-hoc Agent</option>
+              </select>
+              <div id="manual_agent_wrap" style="display:none; margin-top:6px;">
+                <input id="manual_agent_name" type="text" placeholder="Agent Name" style="background:#fff; border:1px solid #cfd8dc; border-radius:6px; height:38px; padding:0 8px; margin-bottom:4px; box-sizing:border-box;">
+                <input id="manual_agent_mobile" type="tel" placeholder="Agent WhatsApp Mobile (10 digits)" style="background:#fff; border:1px solid #cfd8dc; border-radius:6px; height:38px; padding:0 8px; box-sizing:border-box;">
+              </div>
             </div>
             <div class="col s12 m6" style="margin-bottom:6px;">
-              <span class="field-label">Order Stage</span>
+              <span class="field-label">Initial Order Stage</span>
               <select id="order_status" class="browser-default" onchange="document.getElementById('reason_box').style.display = this.value === 'Not Actioned' ? 'block' : 'none'">
-                <option value="Registered" selected>1. Registered (New Order)</option>
-                <option value="Pickup Assigned">2. Pickup Assigned</option>
-                <option value="Sample Collected">3. Sample Collected</option>
-                <option value="Lab Processing">4. Lab Processing</option>
-                <option value="Report Submitted">5. Report Submitted (Actioned)</option>
-                <option value="Not Actioned">6. Not Actioned / Delayed</option>
+                <option value="Pickup Assigned" selected>Pickup Assigned (Auto-Dispatch Agent)</option>
+                <option value="Registered">Registered (Hold Dispatch)</option>
+                <option value="Sample Collected">Sample Collected</option>
+                <option value="Lab Processing">Lab Processing</option>
+                <option value="Report Submitted">Report Submitted</option>
+                <option value="Not Actioned">Not Actioned / Delayed</option>
               </select>
             </div>
             <div id="reason_box" class="col s12 m6" style="display:none; margin-bottom:6px;">
@@ -217,18 +212,22 @@
           </div>
         </div>
 
-        <!-- PAYMENT & CONTACT -->
+        <!-- PAYMENT, WHATSAPP & EMAIL -->
         <div class="row" style="margin-bottom:8px;">
-          <div class="col s12 m6" style="margin-bottom:12px;">
+          <div class="col s12 m4" style="margin-bottom:12px;">
             <span class="field-label">Mode of Payment *</span>
             <select id="mode_of_payment" class="browser-default" onchange="document.getElementById('pay_other_wrap').style.display = this.value === 'Other' ? 'block' : 'none'"></select>
             <div id="pay_other_wrap" style="display:none; margin-top:6px;">
               <input id="mode_of_payment_other" type="text" placeholder="Specify payment mode">
             </div>
           </div>
-          <div class="input-field col s12 m6" style="margin-top:18px;">
+          <div class="input-field col s12 m4" style="margin-top:18px;">
             <input id="owner_mobile" type="tel">
-            <label for="owner_mobile">Owner Mobile (WhatsApp Updates)</label>
+            <label for="owner_mobile">Owner Mobile (WhatsApp)</label>
+          </div>
+          <div class="input-field col s12 m4" style="margin-top:18px;">
+            <input id="owner_email" type="email">
+            <label for="owner_email">Owner Email (Report PDF)</label>
           </div>
         </div>
 
@@ -241,7 +240,7 @@
 
         <div class="btn-row">
           <button type="button" class="btn grey darken-1" onclick="resetForm()">RESET</button>
-          <button type="submit" id="submit_btn" class="btn red darken-2">SUBMIT ORDER</button>
+          <button type="submit" id="submit_btn" class="btn red darken-2">SUBMIT &amp; DISPATCH ORDER</button>
         </div>
       </form>
     </div>
@@ -251,7 +250,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
   <script>
     const PVD_DATA = {"Species":["Dog","Cat","Cow","Buffalo","Bul","Horse","Rabbit","Goat","Sheep","Human (Only for Brucellosis)","Bird","Other"],"Gender/Age":["Male","Female","Other"],"REF.BY.DOCTOR":["Dr.Rekha Patel (Solapur)","Dr.Netaji Shingate","Dr.Kadam (Solapur)","Dr.N.Mahajan (Baramati)","Dr.Ranjeet Navale (Solapur)","Dr.Prashant Parandkar","Dr.Metkari (Markal)","Dr.Khore (Manjari)","Dr.Chamare","Dr.Santosh Garande (Markal)","Dr.Tasgaonkar (Satara)","Dr.Survase Baramati","Dr.Gaurav Mestry","Dr.Theurkar (Khed)","Shiv pharma (saswad)","Dr.Namrata Ambekar","Dr.Shaileja Khobragade","Dr.Rushikesh Pokale","Dr.Preeti Chikhalikar","Dr.Pramod Dhigore(Chakan)","Dr.Suraj Naiknaware","Dr.Anil Lahane","Dr.Anil Chaudhary","Dr.PVD","Other"],"LOCATION":["Chakan","Latur","Happy Paws Pet clinic, Solapur","Solapur","Dr.Kadams Pet Clinic, Solapur","Mulshi","Khed","PetHome Baramati","Pirangut","Nashik","Farm Five Agro,Manjari","Manjari","Markal","Satara","Animal rahat Solapur","Pet Care Clinic, Solapur","Saswad","Goa","Other"],"NAME OF TEST":["Haemogram/CBC","Fecal Examination","Skin Scrapping","Urine - Routine","Urine Protein: Creatinine Ratio","Cross Matching per donar: including CBC of donor (CBC of recipient will be charged extra)","Culture and Sensitivity (Aerobic Bacterial)","Culture and Sensitivity (Fungal)","T4-Total","T4-Free","T3- Total","TSH","T. Panel-1 (T3, T4-Total, TSH)","T. Panel-2 (T4-Total, Free)","Testosterone","Estrogen","Progesterone","Cytology:","Histopathology","Vitamin B12","Vitamin D3","Liver Function Test (LFT):","Kidney Function Test (KFT):","LFT & KFT","Pancreatic Function (PFT):","Lipid Profile:","Cardiac Enzymes:","Full Profile:","Routine Biochemical Profile: ","Complete Profile:","Kidney-Lyte Profile:","Pre-operative Profile:","Geriatric Profile:","ALT/SGPT","ALP (Alk Phos)","BUN/ Urea","Creatinine","Bilirubin, Total","Bilirubin, Direct","Total Proteins","Albumin","Amylase","Lipase","Glucose","Chol-Total","Chol-LDL/Chol- HDL","Triglycerides","Creat Kinase","CK-MB","GGT","Bile Acids-Total","LDH","Uric Acid","Phenobarb (Gardinal)","CRP","Anti CCP","Cortisol-Random","Electrolytes: (Sodium/ Potassium/Chlorides)","Calcium","Phosphorus","Magnesium","Bicarbonate","Beucella RBPT","D-dimer","Iron","Zinc","FLOTE","Sex Determination Test","Semen Culture","Creatine Phosphokinase (CPK)","Hba1c","Fructosamine","FSH","LH","SDMA ","Canine Pancreatic Lipase (CPL)","RA Factor (Rheumatoid arthritis) ","Total iron","Ferratin ","A1 & A2","Canine Distemper Virus Antigen (CDV Ag)","Canine Parvo Virus Antigen (CPV Ag)","Canine Brucella Antibody (Brucella canis Ab)","Canine Parvo/Corona/Giardia Antigen (CPV/CCV/Giardia Ag)","Canine Distemper & Adeno & Influenza Virus Antigen (CDV/CAV/CIV Ag) Combo","SNAP 4DX plus","PCR Canine Tick Fever Panel (10 Parasite)","PCR Canine Tick Fever Panel","PCR Canine Babesia Panel","PCR Mycoplasma haemocanis","PCR Canine Leptospira spp.","PCR Canine Rabies virus","PCR Canine Distemper virus (CDV)","PCR Canine Parvovirus-2","PCR Canine Herpesvirus","PCR Canine Diarrheal Panel","PCR Canine Respiratory / Kennel Cough","PCR Feline Diarrheal Panel","Feline Immunodeficiency Virus Antibody /Feline Leukemia Virus Antigen (FIV Ab/FeLV Ag) Combo","Toxoplasma IgG/IgM Antibody (TOXO Ab)","PCR FELINE Tick Fever Panel","PCR Feline Infectious Peritonitis (FIP)","PCR Feline Parvovirus","PCR Feline Immunodeficiency virus (FIV) Feline Leukemia virus (FeLV)","PCR Mycoplasma haemofelis/ Haemobartonella felis (Feline Infectious Anaemia- FIA)","PCR Anaplasma phagocytophilum","PCR Anaplasma marginale / centrale","PCR Babesia felis","PCR Brucella spp.","PCR Feline Leptospira spp.","PCR Feline Rabies virus","PCR Equine Haemoprotozoal/ Rickettsial Panel","PCR Equine Neurological Panel","PCR Equine Viral Panel","PCR Equine Leptospira spp.","PCR Equine Herpesvirus","PCR Equine Herpesvirus-4 (EHV-4)","PCR Equine Herpesviral Panel","PCR Theileria equi","PCR Sarcocystis neurona","PCR Bovine Tuberculosis","PCR Infectious bovine rhinotracheitis (IBR) bovine herpesvirus-1","PCR Trypanosoma evansi","PCR Feline Respiratory Panel","PCR Feline Panleukopenia Virus (FPV) /Parvovirus","PCR Lumpy Skin Disease  (LSD) ","PCR Tuberculosis (TB)","West Nile virus (WNV)","Analytical Testing","Analytical Testing (Shelf life)","Hemorrhagic septicemia (HS) ","PCR Johne's disease (JD) Test","ELISA Brucellosis Test ","Ammonia","CMT","Leishmaniasis","Dirofilaria immitis (Heartworm)","Dirofilaria repens/D. hongkongensis"],"Mode of Payment":["Cash","Online","Pending","Other"],"priceList":[["Haemogram/CBC",500],["Fecal Examination",500],["Skin Scrapping",500],["Urine - Routine",500],["Urine Protein: Creatinine Ratio",500],["Cross Matching per donar: including CBC of donor (CBC of recipient will be charged extra)",600],["Culture and Sensitivity (Aerobic Bacterial)",900],["Culture and Sensitivity (Fungal)",1800],["T4-Total",400],["T4-Free",500],["T3- Total",400],["TSH",500],["T. Panel-1 (T3, T4-Total, TSH)",1200],["T. Panel-2 (T4-Total, Free)",800],["Testosterone",1100],["Estrogen",1100],["Progesterone",1100],["Cytology:",600],["Histopathology",1100],["Vitamin B12",750],["Vitamin D3",1750],["Liver Function Test (LFT):",600],["Kidney Function Test (KFT):",500],["LFT & KFT",1100],["Pancreatic Function (PFT):",500],["Lipid Profile:",600],["Cardiac Enzymes:",800],["Full Profile:",2000],["Routine Biochemical Profile: ",2200],["Complete Profile:",3800],["Kidney-Lyte Profile:",1400],["Pre-operative Profile:",1200],["Geriatric Profile:",1800],["ALT/SGPT",175],["ALP (Alk Phos)",175],["BUN/ Urea",175],["Creatinine",175],["Bilirubin, Total",175],["Bilirubin, Direct",175],["Total Proteins",175],["Albumin",175],["Amylase",250],["Lipase",250],["Glucose",175],["Chol-Total",175],["Chol-LDL/Chol- HDL",350],["Triglycerides",175],["Creat Kinase",200],["CK-MB",350],["GGT",250],["Bile Acids-Total",2000],["LDH",350],["Uric Acid",175],["Phenobarb (Gardinal)",1700],["CRP",700],["Anti CCP",2200],["Cortisol-Random",950],["Electrolytes: (Sodium/ Potassium/Chlorides)",900],["Calcium",175],["Phosphorus",175],["Magnesium",175],["Bicarbonate",500],["Beucella RBPT",400],["D-dimer",1400],["Iron",2250],["Zinc",2250],["FLOTE",2250],["Sex Determination Test",1200],["Semen Culture",900],["Creatine Phosphokinase (CPK)",350],["Hba1c",800],["Fructosamine",1300],["FSH",1000],["LH",800],["SDMA ",4200],["Canine Pancreatic Lipase (CPL)",1500],["RA Factor (Rheumatoid arthritis) ",700],["Total iron",800],["Ferratin ",1000],["A1 & A2",2500],["Canine Distemper Virus Antigen (CDV Ag)",1100],["Canine Parvo Virus Antigen (CPV Ag)",1100],["Canine Brucella Antibody (Brucella canis Ab)",1000],["Canine Parvo/Corona/Giardia Antigen (CPV/CCV/Giardia Ag)",1100],["Canine Distemper & Adeno & Influenza Virus Antigen (CDV/CAV/CIV Ag) Combo",1100],["SNAP 4DX plus",2200],["PCR Canine Tick Fever Panel (10 Parasite)",5500],["PCR Canine Tick Fever Panel",4500],["PCR Canine Babesia Panel",2500],["PCR Mycoplasma haemocanis",2000],["PCR Canine Leptospira spp.",3000],["PCR Canine Rabies virus",3000],["PCR Canine Distemper virus (CDV)",2500],["PCR Canine Parvovirus-2",2500],["PCR Canine Herpesvirus",2500],["PCR Canine Diarrheal Panel",5000],["PCR Canine Respiratory / Kennel Cough",5000],["PCR Feline Diarrheal Panel",5500],["Feline Immunodeficiency Virus Antibody /Feline Leukemia Virus Antigen (FIV Ab/FeLV Ag) Combo",1000],["Toxoplasma IgG/IgM Antibody (TOXO Ab)",900],["PCR FELINE Tick Fever Panel",3000],["PCR Feline Infectious Peritonitis (FIP)",2500],["PCR Feline Parvovirus",2500],["PCR Feline Immunodeficiency virus (FIV) Feline Leukemia virus (FeLV)",2500],["PCR Mycoplasma haemofelis/ Haemobartonella felis (Feline Infectious Anaemia- FIA)",2000],["PCR Anaplasma phagocytophilum",2000],["PCR Anaplasma marginale / centrale",1500],["PCR Babesia felis",2000],["PCR Brucella spp.",2000],["PCR Feline Leptospira spp.",3000],["PCR Feline Rabies virus",3000],["PCR Equine Haemoprotozoal/ Rickettsial Panel",4500],["PCR Equine Neurological Panel",4500],["PCR Equine Viral Panel",2500],["PCR Equine Leptospira spp.",3000],["PCR Equine Herpesvirus",2500],["PCR Equine Herpesvirus-4 (EHV-4)",2800],["PCR Equine Herpesviral Panel",3500],["PCR Theileria equi",2000],["PCR Sarcocystis neurona",2500],["PCR Bovine Tuberculosis",2000],["PCR Infectious bovine rhinotracheitis (IBR) bovine herpesvirus-1",2000],["PCR Trypanosoma evansi",2000],["PCR Feline Respiratory Panel",4500],["PCR Feline Panleukopenia Virus (FPV) /Parvovirus",2500],["PCR Lumpy Skin Disease  (LSD) ",2000],["PCR Tuberculosis (TB)",2500],["West Nile virus (WNV)",2200],["Hemorrhagic septicemia (HS) ",1500],["PCR Johne's disease (JD) Test",2000],["ELISA Brucellosis Test ",650],["Ammonia",1000],["CMT",400],["Leishmaniasis",2500],["Dirofilaria immitis (Heartworm)",2000],["Dirofilaria repens/D. hongkongensis",2000]]};
-    const API_URL = 'https://pvd-api-142133401500.asia-south1.run.app/api/orders/create';
+    const BASE_API = 'https://pvd-api-142133401500.asia-south1.run.app';
 
     const priceMap = {};
     const autoCompleteData = {};
@@ -267,6 +266,29 @@
       (items || []).forEach(v => { html += '<option value="' + v + '">' + v + '</option>'; });
       if (!(items || []).includes('Other')) html += '<option value="Other">Other</option>';
       el.innerHTML = html;
+    }
+
+    function loadLiveAgents() {
+      fetch(BASE_API + '/api/agents')
+        .then(r => r.json())
+        .then(res => {
+          if (res.ok && Array.isArray(res.agents) && res.agents.length > 0) {
+            const sel = document.getElementById('agent_select');
+            let opts = '';
+            res.agents.forEach((a, idx) => {
+              opts += '<option value="' + a.name + '|' + a.mobile + '"' + (idx === 0 ? ' selected' : '') + '>' +
+                      a.name + ' (' + a.mobile + ')' + (a.hub ? ' — ' + a.hub : '') + '</option>';
+            });
+            opts += '<option value="">Unassigned</option>';
+            opts += '<option value="MANUAL">+ Enter New / Ad-hoc Agent</option>';
+            sel.innerHTML = opts;
+          }
+        })
+        .catch(() => {});
+    }
+
+    function onAgentSelectChange(sel) {
+      document.getElementById('manual_agent_wrap').style.display = sel.value === 'MANUAL' ? 'block' : 'none';
     }
 
     function bindTestInputs() {
@@ -327,10 +349,22 @@
       const mode_of_payment = paySel === 'Other' ? getVal('mode_of_payment_other') : paySel;
       const history_remark = getVal('history_remark');
       const owner_mobile = getVal('owner_mobile');
+      const owner_email = getVal('owner_email');
       const lab_hub = getVal('lab_hub');
-      const assigned_agent = getVal('assigned_agent');
       const order_status = getVal('order_status');
       const unactioned_reason = getVal('unactioned_reason');
+
+      let assigned_agent = 'Unassigned';
+      let agent_mobile = '';
+      const agentVal = getVal('agent_select');
+      if (agentVal === 'MANUAL') {
+        assigned_agent = getVal('manual_agent_name') || 'Unassigned';
+        agent_mobile = getVal('manual_agent_mobile');
+      } else if (agentVal && agentVal.includes('|')) {
+        const parts = agentVal.split('|');
+        assigned_agent = parts[0];
+        agent_mobile = parts[1];
+      }
 
       if (!name_of_owner) { alert("Please fill 'Name of Owner'"); return false; }
       if (!species) { alert("Please select 'Species'"); return false; }
@@ -343,15 +377,16 @@
       const payload = {
         name_of_owner, pet_name, species, breed, gender_age,
         ref_by_doctor, location, testsSelected: testsArr.join('; '),
-        total: String(total), mode_of_payment, history_remark, owner_mobile,
-        lab_hub, assigned_agent, order_status, unactioned_reason
+        total: String(total), mode_of_payment, history_remark,
+        owner_mobile, owner_email, lab_hub,
+        assigned_agent, agent_mobile, order_status, unactioned_reason
       };
 
       const btn = document.getElementById('submit_btn');
       btn.disabled = true;
-      btn.innerText = 'SUBMITTING...';
+      btn.innerText = 'DISPATCHING...';
 
-      fetch(API_URL, {
+      fetch(BASE_API + '/api/orders/create', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
@@ -359,16 +394,17 @@
       .then(r => r.json())
       .then(res => {
         btn.disabled = false;
-        btn.innerText = 'SUBMIT ORDER';
+        btn.innerText = 'SUBMIT & DISPATCH ORDER';
         if (res.ok) {
           document.getElementById('order_success_details').innerHTML =
             '<strong>Order ID:</strong> ' + res.orderId + '<br>' +
             '<strong>Timestamp:</strong> ' + res.timestamp + '<br>' +
             '<strong>Lab Hub:</strong> ' + lab_hub + ' (' + location + ')<br>' +
+            '<strong>Assigned Agent:</strong> ' + assigned_agent + (agent_mobile ? ' (' + agent_mobile + ')' : '') + '<br>' +
             '<strong>Owner / Patient:</strong> ' + name_of_owner + ' — ' + (pet_name || species) + '<br>' +
             '<strong>Tests:</strong> ' + payload.testsSelected + '<br>' +
             '<strong>Total Amount:</strong> ₹' + total + ' (' + mode_of_payment + ')<br>' +
-            '<strong>Stage:</strong> ' + order_status;
+            '<strong>Stage:</strong> ' + (res.status || order_status);
           document.getElementById('order_success_banner').style.display = 'block';
           window.scrollTo({ top: 0, behavior: 'smooth' });
         } else {
@@ -377,7 +413,7 @@
       })
       .catch(err => {
         btn.disabled = false;
-        btn.innerText = 'SUBMIT ORDER';
+        btn.innerText = 'SUBMIT & DISPATCH ORDER';
         alert('⚠️ Submission failed: ' + err.message);
       });
 
@@ -401,6 +437,7 @@
         'Pending',
         'Other'
       ]);
+      loadLiveAgents();
       bindTestInputs();
     });
   </script>
