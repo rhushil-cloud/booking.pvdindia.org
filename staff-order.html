@@ -15,25 +15,17 @@
     .header-card {
       background: #fff;
       border-radius: 12px;
-      padding: 14px 18px 10px;
+      padding: 10px 14px;
       box-shadow: 0 4px 16px rgba(0,0,0,0.08);
       margin-bottom: 18px;
       text-align: center;
     }
-    .header-card img.main-banner {
+    .header-card img {
       max-width: 100%;
       height: auto;
       display: block;
       margin: 0 auto;
-    }
-    .animal-strip {
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed #cfd8dc;
-      font-size: 13px;
-      color: #37474f;
-      font-weight: 600;
-      letter-spacing: 0.3px;
+      border-radius: 8px;
     }
     .form-card {
       background: #fff;
@@ -70,58 +62,33 @@
       margin: 18px 0;
     }
     .ops-title { font-weight: 800; color: #1565c0; font-size: 13px; margin-bottom: 12px; letter-spacing: 0.4px; }
+    .inline-new-input {
+      background: #fff !important;
+      border: 1px solid #90caf9 !important;
+      border-radius: 6px !important;
+      height: 38px !important;
+      padding: 0 10px !important;
+      margin-top: 6px !important;
+      margin-bottom: 4px !important;
+      box-sizing: border-box !important;
+    }
     .btn-row { display: flex; gap: 12px; margin-top: 20px; }
     .btn-row button { flex: 1; height: 44px; font-weight: 700; border-radius: 6px; }
   </style>
 </head>
 <body>
   <div class="main-wrap">
-    <!-- SUCCESS CONFIRMATION BANNER -->
-    <div id="order_success_banner" style="display:none; margin-bottom:18px; padding:18px 20px; background:#e8f5e9; border:2px solid #2e7d32; border-radius:10px; color:#1b5e20;">
-      <h6 style="margin:0 0 8px; font-weight:800; font-size:17px;">✅ Order Registered & Dispatched!</h6>
-      <div id="order_success_details" style="font-size:14px; line-height:1.6;"></div>
-      <button type="button" class="btn green darken-2" style="margin-top:12px;" onclick="window.location.reload()">+ Create Another Order</button>
+    <!-- COMPACT STAFF DISPATCH CONFIRMATION TOAST -->
+    <div id="order_success_banner" style="display:none; margin-bottom:16px; padding:14px 18px; background:#e8f5e9; border-left:5px solid #2e7d32; border-radius:8px; color:#1b5e20; box-shadow:0 2px 10px rgba(0,0,0,0.06);">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <div id="order_success_details" style="font-size:14px; font-weight:600;"></div>
+        <button type="button" class="btn-small green darken-2" onclick="document.getElementById('order_success_banner').style.display='none'">OK</button>
+      </div>
     </div>
 
-    <!-- ORIGINAL PVD / CHAITANYA / VERITY VET BANNER + MULTI-SPECIES STRIP -->
-    <div class="header-card" style="padding:18px 22px; border-top:5px solid #d32f2f; background:linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);">
-      <div style="font-size:13px; font-style:italic; font-weight:700; color:#263238; margin-bottom:10px; text-decoration:underline;">
-        Together Serving Nation by serving Animal
-      </div>
-      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-around; gap:16px; padding:6px 0;">
-        <div style="display:flex; align-items:center; gap:10px;">
-          <div style="display:grid; grid-template-columns:repeat(3,14px); gap:3px;">
-            <span style="width:14px;height:14px;"></span><span style="width:14px;height:14px;background:#e53935;border-radius:2px;"></span><span style="width:14px;height:14px;"></span>
-            <span style="width:14px;height:14px;background:#e53935;border-radius:2px;"></span><span style="width:14px;height:14px;"></span><span style="width:14px;height:14px;border:3px solid #e53935;border-radius:50%;box-sizing:border-box;"></span>
-            <span style="width:14px;height:14px;background:#e53935;border-radius:2px;"></span><span style="width:14px;height:14px;background:#1e88e5;border-radius:2px;"></span><span style="width:14px;height:14px;background:#1e88e5;border-radius:50%;"></span>
-          </div>
-          <div style="text-align:left; line-height:1.15;">
-            <div style="font-weight:900; color:#d32f2f; font-size:12px;">PIONEER</div>
-            <div style="font-weight:700; color:#1565c0; font-size:11px;">in VETERINARY</div>
-            <div style="font-weight:700; color:#1565c0; font-size:11px;">DIAGNOSTICS</div>
-          </div>
-        </div>
-        <div style="text-align:center; line-height:1.15;">
-          <div style="font-weight:900; color:#1a237e; font-size:18px; letter-spacing:0.5px;">CHAITANYA</div>
-          <div style="font-weight:800; color:#283593; font-size:13px; letter-spacing:1px;">LABORATORIES</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <div style="font-weight:900; font-size:32px; color:#00897b; line-height:1;">V</div>
-          <div style="text-align:left; line-height:1.15;">
-            <div style="font-weight:900; color:#1565c0; font-size:14px;">VERITY VET</div>
-            <div style="font-weight:800; color:#1565c0; font-size:13px;">LABORATORIES</div>
-          </div>
-        </div>
-      </div>
-      <div style="margin-top:8px; font-size:13px; font-weight:700; color:#263238; text-decoration:underline;">
-        Advanced multi-species veterinary diagnostics services in India
-      </div>
-      <div style="margin-top:6px; font-size:13px; font-weight:800; color:#1565c0;">
-        www.pvdindia.org &nbsp;&bull;&nbsp; 9082245254
-      </div>
-      <div class="animal-strip" style="margin-top:10px; padding-top:8px; border-top:1px dashed #cfd8dc; font-size:13px; color:#37474f; font-weight:600;">
-        🐄 &nbsp; 🐎 &nbsp; 🐕 &nbsp; 🐈 &nbsp; 🐐 &nbsp; 🐇 &nbsp; 🐖 &nbsp; 🐓 &nbsp; 🦆 &nbsp; | &nbsp; Multi-Species Veterinary Diagnostics &amp; Live Dispatch Portal
-      </div>
+    <!-- EXACT LEGACY PVD / CHAITANYA / VERITY VET BANNER -->
+    <div class="header-card">
+      <img src="https://i.ibb.co/wrZGPSW/1.png" alt="Together Serving Nation by serving Animal — Pioneer in Veterinary Diagnostics, Chaitanya Laboratories, Verity Vet Laboratories">
     </div>
 
     <!-- MAIN ORDER INTAKE FORM -->
@@ -142,8 +109,8 @@
           <div class="col s12 m6" style="margin-bottom:12px;">
             <span class="field-label">Species *</span>
             <select id="species" class="browser-default" onchange="document.getElementById('species_other_wrap').style.display = this.value === 'Other' ? 'block' : 'none'"></select>
-            <div id="species_other_wrap" style="display:none; margin-top:6px;">
-              <input id="species_other" type="text" placeholder="Specify species">
+            <div id="species_other_wrap" style="display:none;">
+              <input id="species_other" class="inline-new-input" type="text" placeholder="Specify species">
             </div>
           </div>
           <div class="input-field col s12 m6" style="margin-top:18px;">
@@ -167,15 +134,15 @@
           <div class="col s12 m6" style="margin-bottom:12px;">
             <span class="field-label">Ref. By Doctor *</span>
             <select id="ref_by_doctor" class="browser-default" onchange="document.getElementById('doc_other_wrap').style.display = this.value === 'Other' ? 'block' : 'none'"></select>
-            <div id="doc_other_wrap" style="display:none; margin-top:6px;">
-              <input id="ref_by_doctor_other" type="text" placeholder="Enter doctor name">
+            <div id="doc_other_wrap" style="display:none;">
+              <input id="ref_by_doctor_other" class="inline-new-input" type="text" placeholder="Enter doctor name">
             </div>
           </div>
           <div class="col s12 m6" style="margin-bottom:12px;">
             <span class="field-label">Location / City *</span>
             <select id="location" class="browser-default" onchange="document.getElementById('loc_other_wrap').style.display = this.value === 'Other' ? 'block' : 'none'"></select>
-            <div id="loc_other_wrap" style="display:none; margin-top:6px;">
-              <input id="location_other" type="text" placeholder="Enter city / location">
+            <div id="loc_other_wrap" style="display:none;">
+              <input id="location_other" class="inline-new-input" type="text" placeholder="Enter city / location">
             </div>
           </div>
         </div>
@@ -183,8 +150,10 @@
         <!-- TESTS REQUIRED -->
         <div class="tests-box">
           <div style="text-align:center; font-weight:800; font-size:13px; color:#263238; margin-bottom:10px;">TESTS REQUIRED *</div>
-          <div class="input-field" style="margin:6px 0;">
-            <input type="text" class="test_name autocomplete" placeholder="Type test name (e.g. Haemogram/CBC, Vitamin D3)...">
+          <div id="tests_container">
+            <div class="input-field" style="margin:6px 0;">
+              <input type="text" class="test_name autocomplete" placeholder="Type test name (e.g. Haemogram/CBC, Vitamin D3)...">
+            </div>
           </div>
           <div style="text-align:center; margin-top:10px;">
             <button type="button" class="btn red darken-2" onclick="addTestField()">+ Add Another Test</button>
@@ -196,40 +165,55 @@
           <span id="total_price">₹ 0</span>
         </div>
 
-        <!-- OPERATIONS & LIVE AGENT DISPATCH -->
+        <!-- OPERATIONS, LIVE AGENT DISPATCH & SLA TRACKING -->
         <div class="ops-box">
           <div class="ops-title">⚙️ OPERATIONS, LIVE AGENT DISPATCH &amp; SLA TRACKING</div>
           <div class="row" style="margin-bottom:0;">
+            <!-- LAB HUB WITH + ENTER NEW HUB -->
             <div class="col s12 m6" style="margin-bottom:12px;">
               <span class="field-label">Lab Hub (Financial Split)</span>
-              <select id="lab_hub" class="browser-default">
+              <select id="lab_hub" class="browser-default" onchange="document.getElementById('manual_hub_wrap').style.display = this.value === 'MANUAL_HUB' ? 'block' : 'none'">
                 <option value="Hub 1 - Pune / Manjari" selected>Hub 1 — Pune / Manjari Lab</option>
                 <option value="Hub 2 - Chakan / Outstation">Hub 2 — Chakan / Outstation Hub</option>
+                <option value="MANUAL_HUB">+ Enter New Lab Hub</option>
               </select>
+              <div id="manual_hub_wrap" style="display:none;">
+                <input id="manual_hub_name" class="inline-new-input" type="text" placeholder="Enter new Lab Hub name (e.g. Hub 3 - Mumbai)">
+              </div>
             </div>
+
+            <!-- ASSIGNED AGENT WITH + ENTER NEW AGENT -->
             <div class="col s12 m6" style="margin-bottom:12px;">
               <span class="field-label">Assigned Pickup Agent (Live List)</span>
-              <select id="agent_select" class="browser-default" onchange="onAgentSelectChange(this)">
+              <select id="agent_select" class="browser-default" onchange="document.getElementById('manual_agent_wrap').style.display = this.value === 'MANUAL' ? 'block' : 'none'">
                 <option value="Priya|9021519034" selected>Priya (9021519034) — Hub 1</option>
                 <option value="">Unassigned</option>
                 <option value="MANUAL">+ Enter New / Ad-hoc Agent</option>
               </select>
-              <div id="manual_agent_wrap" style="display:none; margin-top:6px;">
-                <input id="manual_agent_name" type="text" placeholder="Agent Name" style="background:#fff; border:1px solid #cfd8dc; border-radius:6px; height:38px; padding:0 8px; margin-bottom:4px; box-sizing:border-box;">
-                <input id="manual_agent_mobile" type="tel" placeholder="Agent WhatsApp Mobile (10 digits)" style="background:#fff; border:1px solid #cfd8dc; border-radius:6px; height:38px; padding:0 8px; box-sizing:border-box;">
+              <div id="manual_agent_wrap" style="display:none;">
+                <input id="manual_agent_name" class="inline-new-input" type="text" placeholder="New Agent Name">
+                <input id="manual_agent_mobile" class="inline-new-input" type="tel" placeholder="Agent WhatsApp Mobile (10 digits)">
               </div>
             </div>
+
+            <!-- INITIAL ORDER STAGE WITH + ENTER NEW STAGE -->
             <div class="col s12 m6" style="margin-bottom:6px;">
               <span class="field-label">Initial Order Stage</span>
-              <select id="order_status" class="browser-default" onchange="document.getElementById('reason_box').style.display = this.value === 'Not Actioned' ? 'block' : 'none'">
+              <select id="order_status" class="browser-default" onchange="onStageChange(this)">
                 <option value="Pickup Assigned" selected>Pickup Assigned (Auto-Dispatch Agent)</option>
                 <option value="Registered">Registered (Hold Dispatch)</option>
                 <option value="Sample Collected">Sample Collected</option>
                 <option value="Lab Processing">Lab Processing</option>
                 <option value="Report Submitted">Report Submitted</option>
                 <option value="Not Actioned">Not Actioned / Delayed</option>
+                <option value="MANUAL_STAGE">+ Enter Custom Order Stage</option>
               </select>
+              <div id="manual_stage_wrap" style="display:none;">
+                <input id="manual_stage_name" class="inline-new-input" type="text" placeholder="Enter custom stage name">
+              </div>
             </div>
+
+            <!-- NOT ACTIONED REASON -->
             <div id="reason_box" class="col s12 m6" style="display:none; margin-bottom:6px;">
               <span class="field-label" style="color:#c62828;">Not Actioned Reason</span>
               <select id="unactioned_reason" class="browser-default">
@@ -249,8 +233,8 @@
           <div class="col s12 m4" style="margin-bottom:12px;">
             <span class="field-label">Mode of Payment *</span>
             <select id="mode_of_payment" class="browser-default" onchange="document.getElementById('pay_other_wrap').style.display = this.value === 'Other' ? 'block' : 'none'"></select>
-            <div id="pay_other_wrap" style="display:none; margin-top:6px;">
-              <input id="mode_of_payment_other" type="text" placeholder="Specify payment mode">
+            <div id="pay_other_wrap" style="display:none;">
+              <input id="mode_of_payment_other" class="inline-new-input" type="text" placeholder="Specify payment mode">
             </div>
           </div>
           <div class="input-field col s12 m4" style="margin-top:18px;">
@@ -319,8 +303,9 @@
         .catch(() => {});
     }
 
-    function onAgentSelectChange(sel) {
-      document.getElementById('manual_agent_wrap').style.display = sel.value === 'MANUAL' ? 'block' : 'none';
+    function onStageChange(sel) {
+      document.getElementById('reason_box').style.display = sel.value === 'Not Actioned' ? 'block' : 'none';
+      document.getElementById('manual_stage_wrap').style.display = sel.value === 'MANUAL_STAGE' ? 'block' : 'none';
     }
 
     function bindTestInputs() {
@@ -352,13 +337,24 @@
       wrapper.className = 'input-field';
       wrapper.style.margin = '6px 0';
       wrapper.innerHTML = '<input type="text" class="test_name autocomplete" placeholder="Type another test name...">';
-      last.parentNode.after(wrapper);
+      document.getElementById('tests_container').appendChild(wrapper);
       bindTestInputs();
     }
 
     function getVal(id) {
       const el = document.getElementById(id);
       return el ? (el.value || '').trim() : '';
+    }
+
+    function resetForm() {
+      document.getElementById('infoForm').reset();
+      document.getElementById('tests_container').innerHTML =
+        '<div class="input-field" style="margin:6px 0;"><input type="text" class="test_name autocomplete" placeholder="Type test name (e.g. Haemogram/CBC, Vitamin D3)..."></div>';
+      ['species_other_wrap','doc_other_wrap','loc_other_wrap','manual_hub_wrap','manual_agent_wrap','manual_stage_wrap','reason_box','pay_other_wrap']
+        .forEach(id => { const el = document.getElementById(id); if (el) el.style.display = 'none'; });
+      bindTestInputs();
+      recalcTotal();
+      if (window.M && M.updateTextFields) M.updateTextFields();
     }
 
     function check_filled_data(e) {
@@ -382,8 +378,12 @@
       const history_remark = getVal('history_remark');
       const owner_mobile = getVal('owner_mobile');
       const owner_email = getVal('owner_email');
-      const lab_hub = getVal('lab_hub');
-      const order_status = getVal('order_status');
+
+      const hubSel = getVal('lab_hub');
+      const lab_hub = hubSel === 'MANUAL_HUB' ? (getVal('manual_hub_name') || 'Hub 1 - Pune / Manjari') : hubSel;
+
+      const stageSel = getVal('order_status');
+      const order_status = stageSel === 'MANUAL_STAGE' ? (getVal('manual_stage_name') || 'Pickup Assigned') : stageSel;
       const unactioned_reason = getVal('unactioned_reason');
 
       let assigned_agent = 'Unassigned';
@@ -429,15 +429,10 @@
         btn.innerText = 'SUBMIT & DISPATCH ORDER';
         if (res.ok) {
           document.getElementById('order_success_details').innerHTML =
-            '<strong>Order ID:</strong> ' + res.orderId + '<br>' +
-            '<strong>Timestamp:</strong> ' + res.timestamp + '<br>' +
-            '<strong>Lab Hub:</strong> ' + lab_hub + ' (' + location + ')<br>' +
-            '<strong>Assigned Agent:</strong> ' + assigned_agent + (agent_mobile ? ' (' + agent_mobile + ')' : '') + '<br>' +
-            '<strong>Owner / Patient:</strong> ' + name_of_owner + ' — ' + (pet_name || species) + '<br>' +
-            '<strong>Tests:</strong> ' + payload.testsSelected + '<br>' +
-            '<strong>Total Amount:</strong> ₹' + total + ' (' + mode_of_payment + ')<br>' +
-            '<strong>Stage:</strong> ' + (res.status || order_status);
+            '✅ Order <strong>' + res.orderId + '</strong> logged &amp; dispatched to <strong>' + assigned_agent + '</strong>. ' +
+            'Customer receipt sent via WhatsApp' + (owner_email ? ' &amp; Email (' + owner_email + ')' : '') + '.';
           document.getElementById('order_success_banner').style.display = 'block';
+          resetForm();
           window.scrollTo({ top: 0, behavior: 'smooth' });
         } else {
           alert('⚠️ Server error: ' + (res.error || 'Unknown error'));
@@ -450,11 +445,6 @@
       });
 
       return false;
-    }
-
-    function resetForm() {
-      document.getElementById('infoForm').reset();
-      recalcTotal();
     }
 
     document.addEventListener('DOMContentLoaded', function() {
